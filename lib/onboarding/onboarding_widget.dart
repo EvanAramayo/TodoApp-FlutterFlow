@@ -352,7 +352,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                                           .labelMedium
                                           .fontStyle,
                                     ),
-                                hintText: 'Social Media Handle',
+                                hintText: 'Enter Social Media Handle',
                                 hintStyle: FlutterFlowTheme.of(context)
                                     .labelMedium
                                     .override(
